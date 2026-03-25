@@ -1,0 +1,401 @@
+/* Reset */
+/* إزالة المسافات الافتراضية وتوحيد حجم الصندوق لكل العناصر */
+* {
+  margin: 0; /* إزالة الهامش الافتراضي */
+  padding: 0; /* إزالة الحشو الافتراضي */
+  box-sizing: border-box; /* يجعل عرض وارتفاع العناصر يشمل الحشو والحدود */
+}
+
+/* الخط العربي */
+body {
+  font-family: 'Tajawal', sans-serif; /* استخدام خط Tajawal من جوجل */
+  background-color: #0f172a; /* خلفية داكنة للصفحة */
+  color: #e5e7eb; /* لون الخط الأساسي */
+  padding: 30px; /* مسافة داخلية حول الصفحة */
+}
+
+/* غلاف الصفحة */
+.page-wrapper {
+  max-width: 1200px; /* أقصى عرض للصفحة */
+  margin: auto; /* توسيط الصفحة */
+  background-color: #111827; /* لون خلفية الصفحة الداخلية */
+  border: 1px solid #334155; /* حدود خفيفة للغلاف */
+  border-radius: 18px; /* تدوير حواف الغلاف */
+  overflow: hidden; /* منع أي محتوى من الخروج عن الغلاف */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35); /* ظل خفيف للغلاف */
+}
+
+/* Navbar */
+/* شريط التنقل */
+.navbar {
+  display: flex; /* استخدام Flexbox لترتيب العناصر */
+  justify-content: space-between; /* توزيع المسافة بين الشعار والروابط */
+  align-items: center; /* محاذاة العناصر عموديًا */
+  padding: 25px 50px; /* حشو داخلي */
+  border-bottom: 1px solid #334155; /* خط أسفل الشريط */
+}
+
+/* شعار الموقع */
+.logo {
+  font-size: 30px; /* حجم الخط */
+  font-weight: 700; /* ثخانة الخط */
+  color: #14b8a6; /* لون الشعار */
+}
+
+/* قائمة الروابط */
+.nav-links {
+  list-style: none; /* إزالة النقاط الافتراضية */
+  display: flex; /* ترتيب العناصر أفقيًا */
+  gap: 35px; /* مسافة بين الروابط */
+}
+
+/* روابط Navbar */
+.nav-links a {
+  text-decoration: none; /* إزالة الخط السفلي الافتراضي */
+  color: #e5e7eb; /* لون النص */
+  font-size: 20px; /* حجم الخط */
+  font-weight: 500; /* ثخانة الخط */
+  transition: 0.3s; /* تأثير سلس عند التغيير */
+  padding-bottom: 6px; /* مسافة بين النص والحد السفلي عند التحويم */
+}
+
+/* تأثير عند التحويم أو الرابط النشط */
+.nav-links a:hover,
+.nav-links a.active {
+  color: #14b8a6; /* تغير اللون */
+  border-bottom: 2px solid #14b8a6; /* خط أسفل الرابط */
+}
+
+/* Hero */
+/* قسم المقدمة الكبير */
+.hero {
+  display: flex; /* Flexbox */
+  align-items: center; /* محاذاة رأسية */
+  justify-content: space-between; /* توزيع المسافة */
+  gap: 40px; /* مسافة بين النص والصورة */
+  padding: 60px 50px; /* حشو داخلي */
+  border-bottom: 1px solid #334155; /* خط أسفل القسم */
+}
+
+/* قسم الصورة والنص داخل Hero */
+.hero-image,
+.hero-text {
+  width: 48%; /* عرض كل عنصر تقريبا نصف الصفحة */
+}
+
+/* مساحة الصورة */
+.image-placeholder {
+  height: 360px; /* ارتفاع الصندوق */
+  width: 100%; /* كامل عرض القسم */
+  border: 2px dashed #475569; /* حد منقط */
+  border-radius: 14px; /* تدوير الحواف */
+  display: flex; /* Flexbox */
+  align-items: center; /* محاذاة الصورة عموديًا */
+  justify-content: center; /* محاذاة الصورة أفقيًا */
+  background-color: #1e293b; /* لون الخلفية */
+  overflow: hidden; /* منع خروج الصورة عن الصندوق */
+}
+
+/* الصورة داخل الهيرو */
+.image-placeholder img {
+  width: 100%; /* تغطية كامل الصندوق عرضيًا */
+  height: 100%; /* تغطية كامل الصندوق ارتفاعيًا */
+  object-fit: cover; /* لتغطية الصندوق دون تشويه */
+  border-radius: 12px; /* تدوير حواف الصورة */
+}
+
+/* عنوان Hero */
+.hero-text h1 {
+  font-size: 42px; /* حجم الخط */
+  line-height: 1.3; /* ارتفاع السطر */
+  margin-bottom: 20px; /* مسافة أسفل العنوان */
+}
+
+/* نصوص Hero */
+.hero-text p {
+  font-size: 18px; /* حجم النص */
+  line-height: 1.8; /* ارتفاع السطر */
+  margin-bottom: 15px; /* مسافة أسفل الفقرة */
+  color: #94a3b8; /* لون النص الثانوي */
+}
+
+/* زر Hero */
+.hero-btn {
+  display: inline-block; /* عنصر كتلة داخلية */
+  margin-top: 10px; /* مسافة فوق الزر */
+  background-color: #14b8a6; /* لون الخلفية */
+  color: #0f172a; /* لون النص */
+  text-decoration: none; /* إزالة الخط السفلي */
+  padding: 12px 26px; /* حشو داخلي */
+  border-radius: 10px; /* تدوير الحواف */
+  font-weight: 700; /* ثخانة الخط */
+  font-size: 18px; /* حجم الخط */
+  transition: 0.3s; /* تأثير سلس عند التحويم */
+}
+
+/* تأثير Hover للزر */
+.hero-btn:hover {
+  transform: translateY(-3px); /* رفع الزر قليلًا */
+  background-color: #0ea5a4; /* تغيير لون الخلفية */
+}
+
+/* Shared sections */
+/* جميع الأقسام المشتركة */
+.section-box {
+  padding: 50px; /* حشو داخلي */
+  border-bottom: 1px solid #334155; /* خط أسفل القسم */
+}
+
+/* عنوان القسم */
+.section-title {
+  text-align: center; /* محاذاة في الوسط */
+  font-size: 42px; /* حجم الخط */
+  margin-bottom: 15px; /* مسافة أسفل العنوان */
+}
+
+/* الخط أسفل عنوان القسم */
+.title-line {
+  width: 220px; /* طول الخط */
+  height: 2px; /* ارتفاع الخط */
+  background-color: #334155; /* لون الخط */
+  margin: 0 auto 25px; /* محاذاة في الوسط ومسافة أسفل الخط */
+}
+
+/* نصوص قسم About */
+.about p {
+  text-align: center; /* محاذاة الفقرة */
+  font-size: 18px; /* حجم النص */
+  line-height: 1.8; /* ارتفاع السطر */
+  color: #94a3b8; /* لون النص */
+  max-width: 800px; /* أقصى عرض للنص */
+  margin: 0 auto 12px; /* توسيط النص ومسافة أسفل */
+}
+
+/* عناوين الأقسام المشتركة */
+.section-heading {
+  display: flex; /* Flexbox */
+  align-items: center; /* محاذاة عمودية */
+  justify-content: center; /* محاذاة أفقية */
+  gap: 20px; /* مسافة بين الخط والعنوان */
+  margin-bottom: 35px; /* مسافة أسفل العنوان */
+}
+
+.section-heading span {
+  display: block; /* عرض كعنصر كتلي */
+  height: 2px; /* ارتفاع الخط */
+  flex: 1; /* يتمدد ليغطي المساحة */
+  background-color: #334155; /* لون الخط */
+}
+
+.section-heading h2 {
+  font-size: 40px; /* حجم عنوان القسم */
+}
+
+/* Cards */
+/* حاوية الكروت */
+.cards-container {
+  display: grid; /* استخدام Grid */
+  grid-template-columns: repeat(2, 1fr); /* عمودين متساويين */
+  gap: 30px; /* مسافة بين الكروت */
+  padding: 20px; /* حشو داخلي */
+}
+
+/* الكارد */
+.flip-card {
+  background: transparent; /* خلفية شفافة */
+  height: 400px; /* ارتفاع الكارد */
+  perspective: 1000px; /* تأثير العمق للفلوب */
+}
+
+/* الجزء الداخلي للكارد */
+.flip-card-inner {
+  position: relative; /* لتحديد موضع الواجهتين */
+  width: 100%;
+  height: 100%;
+  transition: transform 0.8s; /* حركة سلسة عند الدوران */
+  transform-style: preserve-3d; /* للحفاظ على تأثير ثلاثي الأبعاد */
+}
+
+/* عند التحويم يتم قلب الكارد */
+.flip-card:hover .flip-card-inner {
+  transform: rotateY(180deg);
+}
+
+/* واجهة الكارد الأمامية والخلفية */
+.flip-card-front,
+.flip-card-back {
+  position: absolute; /* تغطية نفس المساحة */
+  width: 100%;
+  height: 100%;
+  border-radius: 14px; /* تدوير الحواف */
+  overflow: hidden; /* منع خروج المحتوى */
+  backface-visibility: hidden; /* إخفاء الواجهة الخلفية عند الدوران */
+  border: 1px solid #334155; /* حدود الكارد */
+  background-color: #1e293b; /* لون خلفية الكارد */
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25); /* ظل خفيف */
+}
+
+/* واجهة الكارد الأمامية */
+.flip-card-front {
+  display: flex; /* Flexbox */
+  flex-direction: column; /* ترتيب عمودي */
+  align-items: center; /* محاذاة أفقية */
+  justify-content: flex-start; /* محاذاة رأسية من الأعلى */
+  padding: 20px; /* حشو داخلي */
+}
+
+.flip-card-front img {
+  width: 100%; /* تغطية كامل عرض الكارد */
+  height: 260px; /* ارتفاع الصورة */
+  object-fit: cover; /* لتغطية المساحة دون تشويه */
+  border-radius: 10px; /* تدوير الحواف */
+  margin-bottom: 18px; /* مسافة أسفل الصورة */
+}
+
+.flip-card-front h3 {
+  font-size: 22px; /* حجم العنوان */
+  color: #e5e7eb; /* لون النص */
+  text-align: center; /* محاذاة في الوسط */
+  margin-top: auto; /* يدفع العنوان للأسفل عند الحاجة */
+}
+
+/* واجهة الكارد الخلفية */
+.flip-card-back {
+  transform: rotateY(180deg); /* دوران 180 درجة */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 25px; /* حشو داخلي */
+  text-align: center;
+}
+
+.flip-card-back p {
+  font-size: 17px; /* حجم النص */
+  line-height: 1.9; /* ارتفاع السطر */
+  color: #e5e7eb; /* لون النص */
+}
+
+/* تأثير عند التحويم */
+.flip-card:hover .flip-card-front,
+.flip-card:hover .flip-card-back {
+  border-color: #14b8a6; /* تغيير لون الحدود */
+}
+
+/* Contact */
+.contact-list {
+  display: grid; /* Grid */
+  grid-template-columns: repeat(2, 1fr); /* عمودين */
+  gap: 25px; /* مسافة بين الكروت */
+  max-width: 900px; /* أقصى عرض */
+  margin: auto; /* توسيط */
+}
+
+.contact-card {
+  background-color: #1e293b; /* خلفية الكارد */
+  border: 1px solid #334155; /* الحدود */
+  border-radius: 14px; /* تدوير الحواف */
+  padding: 25px 20px; /* حشو داخلي */
+  text-align: center; /* محاذاة النص */
+  transition: 0.3s ease; /* تأثير سلس */
+}
+
+.contact-card:hover {
+  transform: translateY(-5px); /* رفع عند التحويم */
+  border-color: #14b8a6; /* تغيير لون الحدود */
+}
+
+.contact-card h3 {
+  font-size: 24px; /* حجم الاسم */
+  color: #e5e7eb; /* لون الاسم */
+  margin-bottom: 12px; /* مسافة أسفل الاسم */
+}
+
+.contact-card a {
+  text-decoration: none; /* إزالة الخط السفلي */
+  color: #14b8a6; /* لون رقم الهاتف */
+  font-size: 20px; /* حجم الرقم */
+  font-weight: 600; /* ثخانة الخط */
+  transition: 0.3s ease; /* تأثير سلس */
+}
+
+.contact-card a:hover {
+  color: #2dd4bf; /* تغير اللون عند التحويم */
+}
+
+/* Footer */
+.footer {
+  padding: 35px 50px; /* حشو داخلي */
+  text-align: center; /* محاذاة النص في الوسط */
+  background-color: #111827; /* لون خلفية الفوتر */
+}
+
+.footer p {
+  color: #94a3b8; /* لون النص */
+  font-size: 18px; /* حجم الخط */
+}
+
+/* Responsive */
+/* تصميم متجاوب للشاشات المختلفة */
+@media (max-width: 992px) {
+  .hero {
+    flex-direction: column; /* ترتيب عمودي للHero */
+  }
+
+  .hero-image,
+  .hero-text {
+    width: 100%; /* عرض كامل */
+  }
+
+  .hero-text h1 {
+    font-size: 38px; /* تصغير العنوان */
+  }
+
+  .cards-container {
+    grid-template-columns: 1fr; /* عمود واحد للكروت */
+  }
+}
+
+@media (max-width: 768px) {
+  body {
+    padding: 15px; /* تقليل الحشو */
+  }
+
+  .navbar {
+    flex-direction: column; /* ترتيب عمودي لشريط التنقل */
+    gap: 20px; /* مسافة بين العناصر */
+    padding: 20px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap; /* السماح بتغليف الروابط */
+    justify-content: center; /* توسيط الروابط */
+    gap: 20px; /* مسافة بين الروابط */
+  }
+
+  .hero,
+  .section-box,
+  .footer {
+    padding: 30px 20px; /* حشو داخلي أقل */
+  }
+
+  .hero-text h1,
+  .section-title,
+  .section-heading h2 {
+    font-size: 30px; /* تصغير العناوين */
+  }
+
+  .hero-text p,
+  .about p,
+  .flip-card-back p,
+  .contact-card a {
+    font-size: 16px; /* تصغير النصوص */
+  }
+
+  .flip-card {
+    height: 320px; /* تقليل ارتفاع الكروت */
+  }
+
+  .flip-card-front img {
+    height: 180px; /* تقليل ارتفاع الصور داخل الكارد */
+  }
+}

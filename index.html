@@ -1,0 +1,314 @@
+<!doctype html>
+<!-- تعريف نوع المستند بأنه HTML5 -->
+<html lang="ar" dir="rtl">
+<!-- بداية مستند HTML، اللغة عربية، اتجاه النص من اليمين لليسار -->
+
+<head>
+  <meta charset="UTF-8" />
+  <!-- تعريف الترميز ليظهر الحروف العربية بشكل صحيح -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- لجعل الصفحة متوافقة مع الأجهزة المختلفة مثل الموبايل -->
+  <title>Applications of Computer</title>
+  <!-- عنوان الصفحة الذي يظهر في شريط المتصفح -->
+
+  <!-- خطوط جوجل -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <!-- تهيئة الاتصال بخطوط جوجل لتحميل أسرع -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <!-- تهيئة الاتصال بخطوط جوجل مع السماح بالمشاركة بين المصادر -->
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+  <!-- استدعاء خط Tajawal بأوزان مختلفة -->
+
+  <link rel="stylesheet" href="style.css" />
+  <!-- ربط صفحة CSS الخاصة بتنسيق الصفحة -->
+</head>
+
+<body>
+<div class="page-wrapper">
+<!-- بداية محتوى الصفحة بالكامل -->
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <!-- بداية شريط التنقل -->
+    <div class="logo">AKTNSHR Tech</div>
+    <!-- شعار الموقع -->
+    <nav>
+      <ul class="nav-links">
+        <!-- روابط التنقل الرئيسية -->
+        <li><a href="#home" class="active">الرئيسيه</a></li>
+        <li><a href="#about">عنا</a></li>
+        <li><a href="#content">المحتوي</a></li>
+        <li><a href="#contact">التواصل</a></li>
+      </ul>
+    </nav>
+  </header>
+  <!-- نهاية شريط التنقل -->
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <!-- قسم الHero أو المقدمة الكبيرة في الصفحة -->
+    <div class="hero-image">
+      <div class="image-placeholder">
+        <!-- مساحة مخصصة لصورة البطل -->
+        <img src="pic.png" alt="Hero Image" />
+      </div>
+    </div>
+    <div class="hero-text">
+      <!-- نص المقدمة -->
+      <h1>تطبيقات الحاسب لذوي الاحتياجات الخاصة</h1>
+      <p>تعرف على كيفية استخدام الحاسب لدعم ذوي الاحتياجات الخاصة في التعلم والتواصل والأنشطة اليومية.</p>
+      <p>استكشف الأدوات والتقنيات الحديثة التي تجعل التعليم والعمل أكثر سهولة وشمولية للجميع.</p>
+      <a href="trap.html" class="hero-btn">المزيد</a>
+      <!-- زر لمزيد من المعلومات -->
+    </div>
+  </section>
+  <!-- نهاية قسم Hero -->
+
+  <!-- About -->
+  <section class="about section-box" id="about">
+    <!-- قسم عن الدورة -->
+    <h2 class="section-title">عن الدورة</h2>
+    <div class="title-line"></div>
+    <!-- خط أسفل العنوان لتجميله -->
+    <p>يضم هذا القسم مقدمة بسيطة عن الدورة وأهدافها، وأهمية تعلم تطبيقات الحاسب في التعليم الحديث.</p>
+    <p>كما يمكن الحديث عن كيفية دعم التكنولوجيا للطلاب في المهام الأكاديمية واليومية، وتسهيل التعلم لجميع الفئات.</p>
+  </section>
+  <!-- نهاية قسم About -->
+
+  <!-- Content -->
+  <section class="content section-box" id="content">
+    <!-- قسم المحتوى الرئيسي -->
+    <div class="section-heading">
+      <span></span>
+      <h2>محتوي الدورة</h2>
+      <span></span>
+      <!-- عنوان المحتوى مع خطوط جانبية -->
+    </div>
+
+    <div class="cards-container">
+      <!-- حاوية لجميع الكروت -->
+
+      <!-- كارد 1 -->
+      <div class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <!-- وجه الكارد الأمامي -->
+            <img src="pico.png" alt="Topic 01" />
+            <h3>مفهوم التكنولوجيا المساعدة (Assistive Technology)</h3>
+          </div>
+          <div class="flip-card-back">
+            <!-- وجه الكارد الخلفي عند قلبه -->
+            <p>تشير التكنولوجيا المساعدة إلى أي جهاز أو برنامج أو معدات مصممة لمساعدة الأفراد ذوي الإعاقة في أداء المهام التي قد يجدونها صعبة أو مستحيلة...</p>
+          </div>
+        </div>
+      </div>
+      <!-- نهاية كارد 1 -->
+
+      <!-- كارد 2 -->
+      <div class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <img src="pico.png" alt="Topic 02" />
+            <h3>أهمية التكنولوجيا المساعدة في التعليم والعمل</h3>
+          </div>
+          <div class="flip-card-back">
+            <p>في البيئات التعليمية، تسمح التكنولوجيا المساعدة للطلاب ذوي الهمم بالمشاركة في الأنشطة الصفية...</p>
+          </div>
+        </div>
+      </div>
+      <!-- نهاية كارد 2 -->
+
+      <!-- كارد 3 -->
+      <div class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <img src="pico.png" alt="Topic 03" />
+            <h3>برامج قراءة الشاشة (Screen Readers)</h3>
+          </div>
+          <div class="flip-card-back">
+            <p>هي برامج برمجية توفر ردود فعل سمعية من خلال قراءة المحتوى بصوت عالٍ على شاشة الكمبيوتر...</p>
+          </div>
+        </div>
+      </div>
+      <!-- نهاية كارد 3 -->
+
+      <!-- كارد 4 -->
+      <div class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <img src="pico.png" alt="Topic 04" />
+            <h3>المساعدات الحركية (Mobility Aids)</h3>
+          </div>
+          <div class="flip-card-back">
+            <p>المساعدات الحركية هي أجهزة تساعد الأفراد ذوي الإعاقات الجسدية على التحرك بحرية وأمان أكبر...</p>
+          </div>
+        </div>
+      </div>
+      <!-- نهاية كارد 4 -->
+
+      <!-- كارد 5 -->
+      <div class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <img src="pico.png" alt="Topic 05" />
+            <h3>أجهزة توليد الكلام (Speech Generating Devices - SGDs)</h3>
+          </div>
+          <div class="flip-card-back">
+            <p>تساعد أجهزة الاتصال المعزز والبديل (AAC) الأفراد الذين يعانون من ضعف الكلام أو اللغة على التواصل...</p>
+          </div>
+        </div>
+      </div>
+      <!-- نهاية كارد 5 -->
+
+      <!-- كارد 6 -->
+      <div class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <img src="pico.png" alt="Topic 06" />
+            <h3>المساعدات المعرفية وأدوات التنظيم (Cognitive Aids)</h3>
+          </div>
+          <div class="flip-card-back">
+            <p>تدعم المساعدات المعرفية الأفراد الذين يعانون من إعاقات معرفية، مثل صعوبات الذاكرة أو التعلم أو الانتباه...</p>
+          </div>
+        </div>
+      </div>
+      <!-- نهاية كارد 6 -->
+
+      <!-- كارد 7 -->
+      <div class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <img src="pico.png" alt="Topic 07" />
+            <h3>إمكانية الوصول إلى الويب (Web Accessibility)</h3>
+          </div>
+          <div class="flip-card-back">
+            <p>يجب أن تكون جميع العناصر التفاعلية قابلة للوصول باستخدام لوحة المفاتيح فقط...</p>
+          </div>
+        </div>
+      </div>
+      <!-- نهاية كارد 7 -->
+
+      <!-- كارد 8 -->
+      <div class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <img src="pico.png" alt="Topic 08" />
+            <h3>التصميم الشامل للتعلم (Universal Design for Learning - UDL)</h3>
+          </div>
+          <div class="flip-card-back">
+            <p>التصميم الشامل للتعلم يراعي احتياجات جميع المتعلمين، بما في ذلك ذوي الاحتياجات الخاصة...</p>
+          </div>
+        </div>
+      </div>
+      <!-- نهاية كارد 8 -->
+
+      <!-- كارد 9 -->
+      <div class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <img src="pico.png" alt="Topic 09" />
+            <h3>تقنيات المنزل الذكي والتحكم البيئي</h3>
+          </div>
+          <div class="flip-card-back">
+            <p>تسمح أجهزة مثل Alexa وGoogle Home للأفراد بالتحكم في الإضاءة والتدفئة والأجهزة الأخرى...</p>
+          </div>
+        </div>
+      </div>
+      <!-- نهاية كارد 9 -->
+
+      <!-- كارد 10 -->
+      <div class="flip-card">
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <img src="pico.png" alt="Topic 10" />
+            <h3>التحديات: التكلفة والوعي والتعقيد</h3>
+          </div>
+          <div class="flip-card-back">
+            <p>التكلفة العالية، قلة الوعي، وتعقيد بعض التقنيات هي أهم التحديات في اعتماد التكنولوجيا المساعدة...</p>
+          </div>
+        </div>
+      </div>
+      <!-- نهاية كارد 10 -->
+
+    </div>
+    <!-- نهاية حاوية الكروت -->
+  </section>
+  <!-- نهاية قسم Content -->
+
+  <!-- Contact -->
+  <section class="contact section-box" id="contact">
+    <!-- قسم التواصل -->
+    <div class="section-heading">
+      <span></span>
+      <h2>التواصل</h2>
+      <span></span>
+      <!-- عنوان القسم مع خطوط جانبية -->
+    </div>
+
+    <div class="contact-list">
+      <!-- قائمة بطاقات التواصل -->
+      <div class="contact-card">
+        <h3>احمد حسام</h3>
+        <a href="tel:01000000000">01098128426</a>
+        <!-- رقم الهاتف -->
+      </div>
+      <div class="contact-card">
+        <h3>كريم محمود</h3>
+        <a href="tel:01000000001">01002266710</a>
+      </div>
+      <div class="contact-card">
+        <h3>توماس ايمن</h3>
+        <a href="tel:01000000002">01281042193</a>
+      </div>
+      <div class="contact-card">
+        <h3>نور شهاب</h3>
+        <a href="tel:01000000003">01028289524</a>
+      </div>
+      <div class="contact-card">
+        <h3>نور محمد</h3>
+        <a href="tel:01000000003">01146192618</a>
+      </div>
+      <div class="contact-card">
+        <h3>صفيه مصطفي</h3>
+        <a href="tel:01000000003">01229893925</a>
+      </div>
+      <div class="contact-card">
+        <h3>حنين اسلام</h3>
+        <a href="tel:01000000003">01061189764</a>
+      </div>
+      <div class="contact-card">
+        <h3>ريم احمد</h3>
+        <a href="tel:01000000003">01090493359</a>
+      </div>
+      <div class="contact-card">
+        <h3>الاء فوزي</h3>
+        <a href="tel:01000000003">01289478638</a>
+      </div>
+      <div class="contact-card">
+        <h3>اروي محمد</h3>
+        <a href="tel:01000000003">01068154672</a>
+      </div>
+    </div>
+    <!-- نهاية قائمة بطاقات التواصل -->
+  </section>
+  <!-- نهاية قسم Contact -->
+
+  <!-- Footer -->
+  <footer class="footer">
+    <!-- قسم الفوتر -->
+    <div class="section-heading">
+      <span></span>
+      <h2>النهايه</h2>
+      <span></span>
+      <!-- عنوان الفوتر مع خطوط جانبية -->
+    </div>
+    <p> تطبيقات الحاسب الالي لذوي الاحتياجات الخاصه | © 2026 جميع الحقوق محفوظه</p>
+    <!-- حقوق النشر -->
+  </footer>
+  <!-- نهاية Footer -->
+
+</div>
+<!-- نهاية Page Wrapper -->
+</body>
+</html>
+<!-- نهاية مستند HTML -->
